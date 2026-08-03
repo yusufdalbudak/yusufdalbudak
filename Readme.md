@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusuf-dalbudak-6494aa23b/)
 [![YouTube](https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yusufdalbudak-sh)
-[![Website](https://img.shields.io/badge/Website-yusufdalbudak.com-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yusufdalbudak.com/)
+[![SiberHavadis](https://img.shields.io/badge/SiberHavadis-Articles-0F172A?style=for-the-badge&logo=readme&logoColor=white)](https://siberhavadis.com/author/yusuf-dalbudak/)
 [![GitHub](https://img.shields.io/badge/GitHub-yusufdalbudak-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yusufdalbudak)
 
 </div>
@@ -17,7 +17,7 @@ I work at the intersection of **cybersecurity engineering, monitoring, observabi
 
 My day-to-day work includes designing proof-of-concept environments, translating complex product capabilities into clear technical value, preparing demos and workshops, and helping organisations evaluate monitoring and security technologies against real operational requirements.
 
-Outside customer-facing work, I build open-source tools and lab environments around security validation, SOC workflows, network visibility, WAAP/WAF, local-first applications, and AI-assisted analysis.
+Outside customer-facing work, I build open-source tools and lab environments around security validation, SOC workflows, network visibility, WAAP/WAF, local-first applications, and AI-assisted analysis. I also publish technical and strategic cybersecurity articles for professional, editorial, and academic audiences.
 
 > I like building systems that explain **what happened, why it matters, and what to do next**.
 
@@ -26,6 +26,10 @@ name: Yusuf Dalbudak
 location: Istanbul, Türkiye
 role: Cybersecurity & Monitoring Pre-Sales Specialist
 background: Management Information Systems
+professional_identity:
+  - technical pre-sales specialist
+  - cybersecurity researcher and practitioner
+  - technical writer and editor
 working_style:
   - validation-first
   - local-first where practical
@@ -49,7 +53,33 @@ current_focus:
 | **Security validation** | Controlled attack simulation, evidence correlation, exposure validation, and defensive testing |
 | **Application security** | WAAP/WAF concepts, reverse-proxy controls, vulnerability research, and web-security labs |
 | **SOC engineering** | Log triage, detection logic, incident context, and analyst-oriented automation |
-| **Research & communication** | Technical articles, webinars, GitHub projects, and practical learning content |
+| **Research & communication** | Technical articles, academic analysis, webinars, GitHub projects, and practical learning content |
+
+## Writing and publications
+
+I write about cybersecurity, monitoring, operational resilience, vulnerability research, cyber conflict, threat intelligence, application security, and the practical use of security technologies.
+
+| Platform | Focus | Profile |
+| --- | --- | --- |
+| **SiberHavadis** | Cybersecurity news, vulnerability analysis, threat developments, and technical editorial content | [Read articles](https://siberhavadis.com/author/yusuf-dalbudak/) |
+| **ÇözümPark** | Turkish technical articles, practical guides, and enterprise IT/security topics | [Browse articles](https://www.cozumpark.com/?s=yusuf%20dalbudak) |
+| **Academia.edu** | Academic and research-oriented publications in cybersecurity and technology | [View research](https://topkapi.academia.edu/YusufDalbudak) |
+| **LinkedIn Articles** | Professional analysis, technical insights, and industry-facing commentary | [Read articles](https://www.linkedin.com/in/yusuf-dalbudak/recent-activity/articles/) |
+
+<p align="center">
+  <a href="https://siberhavadis.com/author/yusuf-dalbudak/">
+    <img src="https://img.shields.io/badge/SiberHavadis-Author-0F172A?style=flat-square" alt="SiberHavadis author profile" />
+  </a>
+  <a href="https://www.cozumpark.com/?s=yusuf%20dalbudak">
+    <img src="https://img.shields.io/badge/ÇözümPark-Technical_Writing-0B6E99?style=flat-square" alt="ÇözümPark articles" />
+  </a>
+  <a href="https://topkapi.academia.edu/YusufDalbudak">
+    <img src="https://img.shields.io/badge/Academia.edu-Research-41454A?style=flat-square&logo=academia&logoColor=white" alt="Academia.edu research profile" />
+  </a>
+  <a href="https://www.linkedin.com/in/yusuf-dalbudak/recent-activity/articles/">
+    <img src="https://img.shields.io/badge/LinkedIn-Articles-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn articles" />
+  </a>
+</p>
 
 ## Selected projects
 
@@ -111,11 +141,14 @@ I am currently deepening my work in:
 
 ## Connect
 
-I share technical projects, lab notes, product-oriented cybersecurity content, and practical walkthroughs through:
+I share technical projects, research, lab notes, cybersecurity analysis, and practical walkthroughs through:
 
-- [LinkedIn](https://www.linkedin.com/in/yusuf-dalbudak-6494aa23b/)
+- [LinkedIn profile](https://www.linkedin.com/in/yusuf-dalbudak-6494aa23b/)
+- [LinkedIn articles](https://www.linkedin.com/in/yusuf-dalbudak/recent-activity/articles/)
 - [YouTube](https://www.youtube.com/@yusufdalbudak-sh)
-- [Personal website](https://yusufdalbudak.com/)
+- [SiberHavadis author page](https://siberhavadis.com/author/yusuf-dalbudak/)
+- [ÇözümPark articles](https://www.cozumpark.com/?s=yusuf%20dalbudak)
+- [Academia.edu](https://topkapi.academia.edu/YusufDalbudak)
 
 <div align="center">
 
