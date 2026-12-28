@@ -20,6 +20,18 @@ Beyond customer-facing work, I develop practical tools for analysts and engineer
 | :--- | :--- | :--- |
 | PRTG, infrastructure telemetry, availability, alert quality and reporting | Security validation, application security, SOC workflows and threat intelligence | Technical discovery, PoCs, architecture design, product evaluation and enablement |
 
+## GitHub telemetry
+
+<div align="center">
+
+[![Animated public repository telemetry: repositories, stars, forks, language mix and latest pushes](./assets/repository-telemetry.svg)](https://github.com/yusufdalbudak?tab=repositories)
+
+[![Animated public repository signal matrix, coloured by days since last push](./assets/repository-signal.svg)](https://github.com/yusufdalbudak?tab=repositories)
+
+</div>
+
+<sub>Public GitHub repository metadata · automatic daily refresh via GitHub Actions · latest-push distribution is not a commit-count or contribution graph.</sub>
+
 ## Featured projects
 
 <table>

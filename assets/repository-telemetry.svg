@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540" role="img" aria-labelledby="title desc">
+<title id="title">GitHub repository telemetry for yusufdalbudak</title><desc id="desc">Public repository counts, stars, forks, primary languages, recent repository pushes and the monthly distribution of latest push dates. Snapshot 2026-12-28 UTC. No private repository data.</desc>
+<defs><clipPath id="plot"><rect x="594" y="253" width="472" height="137" rx="2"/></clipPath></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;fill:#d8e8df}.muted{fill:#8aa69b}.green{fill:#7ce2a3}.head{font-size:18px;font-weight:700}.tiny{font-size:13px}.label{font-size:13px;letter-spacing:1px}.value{font-size:43px;font-weight:700}.small{font-size:15px}.bar{transform-box:fill-box;transform-origin:left center;animation:grow 1.55s cubic-bezier(.2,.75,.3,1) both}.column{transform-box:fill-box;transform-origin:center bottom;animation:rise 1.4s cubic-bezier(.2,.75,.3,1) both}.scan{animation:sweep 7s linear infinite;opacity:.24}.cursor{animation:blink 1.6s step-end infinite}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(472px)}}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.bar,.column,.scan,.cursor{animation:none}.scan{display:none}}</style>
+<rect x="1" y="1" width="1118" height="538" rx="13" fill="#0b1314" stroke="#28433d" stroke-width="2"/>
+<path d="M1 57H1119" stroke="#28433d" stroke-width="1"/>
+<circle cx="27" cy="29" r="4" fill="#6fdd9c"/><circle cx="43" cy="29" r="4" fill="#375b50"/><circle cx="59" cy="29" r="4" fill="#375b50"/>
+<text x="80" y="35" class="head green">~/yusufdalbudak / repository-telemetry</text>
+<text x="1094" y="34" class="tiny muted" text-anchor="end">PUBLIC DATA · 2026-12-28 UTC</text>
+<rect x="26" y="76" width="258" height="103" rx="7" fill="#101e1d" stroke="#29403b"/>
+<text x="42" y="102" class="label muted">PUBLIC REPOSITORIES</text>
+<text x="42" y="153" class="value green">76</text>
+<rect x="296" y="76" width="258" height="103" rx="7" fill="#101e1d" stroke="#29403b"/>
+<text x="312" y="102" class="label muted">STARS RECEIVED</text>
+<text x="312" y="153" class="value green">16</text>
+<rect x="566" y="76" width="258" height="103" rx="7" fill="#101e1d" stroke="#29403b"/>
+<text x="582" y="102" class="label muted">FORKS RECEIVED</text>
+<text x="582" y="153" class="value green">4</text>
+<rect x="836" y="76" width="258" height="103" rx="7" fill="#101e1d" stroke="#29403b"/>
+<text x="852" y="102" class="label muted">PRIMARY LANGUAGES</text>
+<text x="852" y="153" class="value green">12</text>
+<rect x="26" y="196" width="515" height="247" rx="7" fill="#0e1919" stroke="#29403b"/>
+<text x="44" y="226" class="head">PRIMARY LANGUAGE MIX</text><text x="522" y="226" class="tiny muted" text-anchor="end">61 repos with language</text>
+<text x="44" y="263" class="small">Python</text><rect x="174" y="250" width="260" height="15" rx="3" fill="#21342f"/><rect class="bar" x="174" y="250" width="166.2" height="15" rx="3" fill="#75e2a3" style="animation-delay:0s"/><text x="522" y="263" class="tiny muted" text-anchor="end">39 · 64%</text>
+<text x="44" y="292" class="small">TypeScript</text><rect x="174" y="279" width="260" height="15" rx="3" fill="#21342f"/><rect class="bar" x="174" y="279" width="25.6" height="15" rx="3" fill="#5ecfba" style="animation-delay:0.1s"/><text x="522" y="292" class="tiny muted" text-anchor="end">6 · 10%</text>
+<text x="44" y="321" class="small">Shell</text><rect x="174" y="308" width="260" height="15" rx="3" fill="#21342f"/><rect class="bar" x="174" y="308" width="17.0" height="15" rx="3" fill="#6facd9" style="animation-delay:0.2s"/><text x="522" y="321" class="tiny muted" text-anchor="end">4 · 7%</text>
+<text x="44" y="350" class="small">C#</text><rect x="174" y="337" width="260" height="15" rx="3" fill="#21342f"/><rect class="bar" x="174" y="337" width="8.5" height="15" rx="3" fill="#b9a0eb" style="animation-delay:0.30000000000000004s"/><text x="522" y="350" class="tiny muted" text-anchor="end">2 · 3%</text>
+<text x="44" y="379" class="small">HTML</text><rect x="174" y="366" width="260" height="15" rx="3" fill="#21342f"/><rect class="bar" x="174" y="366" width="8.5" height="15" rx="3" fill="#e3bd79" style="animation-delay:0.4s"/><text x="522" y="379" class="tiny muted" text-anchor="end">2 · 3%</text>
+<text x="44" y="408" class="small">Other</text><rect x="174" y="395" width="260" height="15" rx="3" fill="#21342f"/><rect class="bar" x="174" y="395" width="34.1" height="15" rx="3" fill="#738a84" style="animation-delay:0.5s"/><text x="522" y="408" class="tiny muted" text-anchor="end">8 · 13%</text>
+<text x="44" y="431" class="tiny muted">Repository primary language, not source-code volume.</text>
+<rect x="557" y="196" width="537" height="247" rx="7" fill="#0e1919" stroke="#29403b"/>
+<text x="578" y="226" class="head">LATEST PUSH DISTRIBUTION</text>
+<text x="578" y="247" class="tiny muted">Last 12 months · each repository counted once</text>
+<path d="M594 392H1066" stroke="#263c35" stroke-dasharray="3 5"/>
+<path d="M594 352H1066" stroke="#263c35" stroke-dasharray="3 5"/>
+<path d="M594 312H1066" stroke="#263c35" stroke-dasharray="3 5"/>
+<path d="M594 272H1066" stroke="#263c35" stroke-dasharray="3 5"/>
+<rect x="600.0" y="344.0" width="24" height="48.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0s"/>
+<text x="612.0" y="339.0" text-anchor="middle" class="tiny green">2</text>
+<text x="612.0" y="411" text-anchor="middle" class="tiny muted">Jan</text>
+<rect x="639.3" y="368.0" width="24" height="24.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.065s"/>
+<text x="651.3" y="363.0" text-anchor="middle" class="tiny green">1</text>
+<text x="651.3" y="411" text-anchor="middle" class="tiny muted">Feb</text>
+<rect x="678.6" y="392.0" width="24" height="0.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.13s"/>
+<text x="690.6" y="411" text-anchor="middle" class="tiny muted">Mar</text>
+<rect x="717.9" y="344.0" width="24" height="48.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.195s"/>
+<text x="729.9" y="339.0" text-anchor="middle" class="tiny green">2</text>
+<text x="729.9" y="411" text-anchor="middle" class="tiny muted">Apr</text>
+<rect x="757.2" y="272.0" width="24" height="120.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.26s"/>
+<text x="769.2" y="267.0" text-anchor="middle" class="tiny green">5</text>
+<text x="769.2" y="411" text-anchor="middle" class="tiny muted">May</text>
+<rect x="796.5" y="392.0" width="24" height="0.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.325s"/>
+<text x="808.5" y="411" text-anchor="middle" class="tiny muted">Jun</text>
+<rect x="835.8" y="392.0" width="24" height="0.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.39s"/>
+<text x="847.8" y="411" text-anchor="middle" class="tiny muted">Jul</text>
+<rect x="875.1" y="296.0" width="24" height="96.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.455s"/>
+<text x="887.1" y="291.0" text-anchor="middle" class="tiny green">4</text>
+<text x="887.1" y="411" text-anchor="middle" class="tiny muted">Aug</text>
+<rect x="914.4" y="392.0" width="24" height="0.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.52s"/>
+<text x="926.4" y="411" text-anchor="middle" class="tiny muted">Sep</text>
+<rect x="953.7" y="368.0" width="24" height="24.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.585s"/>
+<text x="965.7" y="363.0" text-anchor="middle" class="tiny green">1</text>
+<text x="965.7" y="411" text-anchor="middle" class="tiny muted">Oct</text>
+<rect x="993.0" y="392.0" width="24" height="0.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.65s"/>
+<text x="1005.0" y="411" text-anchor="middle" class="tiny muted">Nov</text>
+<rect x="1032.3" y="368.0" width="24" height="24.0" rx="2" class="column" fill="#6fdda1" style="animation-delay:0.7150000000000001s"/>
+<text x="1044.3" y="363.0" text-anchor="middle" class="tiny green">1</text>
+<text x="1044.3" y="411" text-anchor="middle" class="tiny muted">Dec</text>
+<g clip-path="url(#plot)"><path class="scan" d="M594 252V392" stroke="#a0ffcb" stroke-width="2"/></g>
+<text x="578" y="431" class="tiny muted">Original, non-archived repos · profile repo excluded.</text>
+<rect x="26" y="460" width="1068" height="58" rx="7" fill="#101e1d" stroke="#29403b"/>
+<text x="44" y="484" class="label muted">LATEST REPOSITORY PUSH</text>
+<text x="44" y="506" class="small green">&gt; atlas-of-minds-labs</text>
+<text x="1075" y="496" class="small muted" text-anchor="end">TypeScript · 2026-12-05 UTC</text>
+<rect x="1077" y="477" width="4" height="20" class="cursor" fill="#7ce2a3" transform="translate(8 0)"/>
+</svg>
