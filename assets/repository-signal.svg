@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="198" viewBox="0 0 1120 198" role="img" aria-labelledby="mt md">
-<title id="mt">Public repository signal matrix</title><desc id="md">Each cell represents one original, non-archived public repository, sorted by most recent push. Colour indicates days since its latest reported push. 71 repositories; snapshot 2026-12-30 UTC.</desc>
+<title id="mt">Public repository signal matrix</title><desc id="md">Each cell represents one original, non-archived public repository, sorted by most recent push. Colour indicates days since its latest reported push. 71 repositories; snapshot 2026-12-31 UTC.</desc>
 <style>text{font-family:ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;fill:#d8e8df}.m{fill:#8aa69b;font-size:14px}.t{fill:#7ce2a3;font-size:18px;font-weight:bold}.signal{animation:signal 1.2s ease-out both;transform-box:fill-box;transform-origin:center}@keyframes signal{from{opacity:.15;transform:scale(.65)}to{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}</style>
 <rect x="1" y="1" width="1118" height="196" rx="13" fill="#0b1314" stroke="#28433d" stroke-width="2"/>
 <text x="26" y="32" class="t">[ SIGNAL MATRIX ]</text><text x="1094" y="32" class="m" text-anchor="end">71 original public repositories</text>
